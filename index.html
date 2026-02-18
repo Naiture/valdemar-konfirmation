@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="[LANGUAGE]">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[SITE_NAME]</title>
+  <meta name="description" content="[DESCRIPTION]">
+  <link rel="icon" href="[FAVICON_PATH]" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="[SITE_NAME]">
+  <meta property="og:description" content="[DESCRIPTION]">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="[URL]">
+  <meta property="og:image" content="[OG_IMAGE_URL]">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="site-logo" aria-label="[SITE_NAME] home">
+        [SITE_NAME]
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation"
+      >
+        <span></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
+        <a href="#features">[NAV_FEATURES]</a>
+        <a href="#about">[NAV_ABOUT]</a>
+        <a href="#cta">[NAV_CTA]</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">[HERO_TITLE]</h1>
+          <p class="hero__subtitle">[HERO_SUBTITLE]</p>
+          <div class="hero__actions">
+            <a href="#cta" class="btn btn-primary">[CTA_BUTTON_TEXT]</a>
+            <a href="#features" class="btn btn-outline">[SECONDARY_BUTTON_TEXT]</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <h2 id="features-title" class="section__title">[FEATURES_TITLE]</h2>
+          <p class="section__subtitle">[FEATURES_SUBTITLE]</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">[FEATURE_1_ICON]</div>
+            <h3 class="card__title">[FEATURE_1_TITLE]</h3>
+            <p class="card__text">[FEATURE_1_TEXT]</p>
+          </article>
+
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">[FEATURE_2_ICON]</div>
+            <h3 class="card__title">[FEATURE_2_TITLE]</h3>
+            <p class="card__text">[FEATURE_2_TEXT]</p>
+          </article>
+
+          <article class="card fade-in">
+            <div class="card__icon" aria-hidden="true">[FEATURE_3_ICON]</div>
+            <h3 class="card__title">[FEATURE_3_TITLE]</h3>
+            <p class="card__text">[FEATURE_3_TEXT]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--alt" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="fade-in">
+            <h2 id="about-title" class="section__title">[ABOUT_TITLE]</h2>
+            <p>[ABOUT_TEXT_1]</p>
+            <p>[ABOUT_TEXT_2]</p>
+          </div>
+          <div class="about-image fade-in">
+            <img src="[ABOUT_IMAGE_SRC]" alt="[ABOUT_IMAGE_ALT]" loading="lazy" width="600" height="450">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="section__header fade-in">
+          <h2 id="cta-title" class="section__title">[CTA_TITLE]</h2>
+          <p class="section__subtitle">[CTA_SUBTITLE]</p>
+        </div>
+        <div class="fade-in">
+          <a href="[CTA_LINK]" class="btn btn-primary">[CTA_BUTTON_TEXT]</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3 class="footer-section__title">[SITE_NAME]</h3>
+          <p>[FOOTER_DESCRIPTION]</p>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">[FOOTER_NAV_TITLE]</h3>
+          <nav aria-label="Footer navigation">
+            <a href="#features">[NAV_FEATURES]</a>
+            <a href="#about">[NAV_ABOUT]</a>
+            <a href="#cta">[NAV_CTA]</a>
+          </nav>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">[FOOTER_CONTACT_TITLE]</h3>
+          <p>[CONTACT_EMAIL]</p>
+          <p>[CONTACT_PHONE]</p>
+          <p>[CONTACT_ADDRESS]</p>
+        </div>
+
+        <div class="footer-section">
+          <h3 class="footer-section__title">[FOOTER_SOCIAL_TITLE]</h3>
+          <a href="[SOCIAL_LINK_1]" target="_blank" rel="noopener noreferrer">[SOCIAL_NAME_1]</a>
+          <a href="[SOCIAL_LINK_2]" target="_blank" rel="noopener noreferrer">[SOCIAL_NAME_2]</a>
+          <a href="[SOCIAL_LINK_3]" target="_blank" rel="noopener noreferrer">[SOCIAL_NAME_3]</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>[COPYRIGHT_TEXT]</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

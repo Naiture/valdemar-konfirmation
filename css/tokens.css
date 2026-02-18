@@ -1,0 +1,114 @@
+/* ==========================================================================
+   Design Tokens
+   ==========================================================================
+   Central design token file for the site. All visual properties are defined
+   here as CSS custom properties and consumed throughout style.css.
+
+   CUSTOMIZATION GUIDE:
+   - Colors: Update the color palette to match the brand
+   - Typography: Change font families and scale to match brand guidelines
+   - Spacing: Adjust if the design requires tighter or looser layouts
+   - Shadows, radii, transitions: Tune for the desired visual character
+   ========================================================================== */
+
+:root {
+
+  /* ---- Colors ----
+     Customize these to match the brand palette.
+     The naming is semantic so downstream rules stay readable. */
+
+  --color-bg-primary:     #FFFFFF;
+  --color-bg-secondary:   #F8F8F6;
+  --color-bg-accent:      #F0EDE8;
+
+  --color-text-primary:   #1A1A1A;
+  --color-text-secondary: #555555;
+
+  --color-accent-primary:   #2D5016;
+  --color-accent-secondary: #C4862B;
+  --color-accent-hover:     #3B7A2E;
+
+  --color-border: #E0E0E0;
+
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+
+  /* ---- Typography ----
+     Swap font families here. The Google Fonts link in index.html must match.
+     Sizes follow a modular scale for visual rhythm. */
+
+  --font-heading: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, monospace;
+
+  --text-xs:   0.75rem;   /* 12px */
+  --text-sm:   0.875rem;  /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-lg:   1.125rem;  /* 18px */
+  --text-xl:   1.25rem;   /* 20px */
+  --text-2xl:  1.5rem;    /* 24px */
+  --text-3xl:  1.875rem;  /* 30px */
+  --text-4xl:  2.25rem;   /* 36px */
+
+  --leading-tight:  1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.75;
+
+  --font-normal:   400;
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+
+
+  /* ---- Spacing ----
+     Consistent spacing scale used for padding, margin, and gap. */
+
+  --space-xs:  0.25rem;  /* 4px  */
+  --space-sm:  0.5rem;   /* 8px  */
+  --space-md:  1rem;     /* 16px */
+  --space-lg:  1.5rem;   /* 24px */
+  --space-xl:  2rem;     /* 32px */
+  --space-2xl: 4rem;     /* 64px */
+  --space-3xl: 10rem;    /* 160px */
+
+
+  /* ---- Border Radius ---- */
+
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+
+  /* ---- Transitions ----
+     Consistent motion throughout the interface. */
+
+  --transition-fast:   150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow:   600ms cubic-bezier(0.16, 1, 0.3, 1);
+
+
+  /* ---- Container ----
+     Max-width and inline padding for the centered content column. */
+
+  --container-max-width: 1200px;
+  --container-padding:   var(--space-md);
+
+
+  /* ---- Shadows ---- */
+
+  --shadow-sm:  0 1px 2px  rgba(0, 0, 0, 0.05);
+  --shadow-md:  0 4px 6px  rgba(0, 0, 0, 0.07);
+  --shadow-lg:  0 10px 15px rgba(0, 0, 0, 0.1);
+
+
+  /* ---- Z-Index Scale ---- */
+
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-fixed:    300;
+  --z-overlay:  400;
+  --z-modal:    500;
+}

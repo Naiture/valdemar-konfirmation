@@ -1,0 +1,9 @@
+# Cloudflare Pages configuration
+# [SITE_NAME] will be replaced by /new-site command
+name = "[SITE_NAME_SLUG]"
+compatibility_date = "2026-02-01"
+
+# For plain HTML mode, output is the root directory
+# For Astro mode, change to "./dist"
+# [site]
+# bucket = "./"
